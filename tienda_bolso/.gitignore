@@ -1,0 +1,15 @@
+# Entornos virtuales
+venv/
+venv_clase/
+__pycache__/
+*.pyc
+
+# Archivos de base de datos
+db.sqlite3
+
+# Archivos de configuración locales
+*.env
+
+# Archivos temporales de VS Code
+.vscode/
+*.log
